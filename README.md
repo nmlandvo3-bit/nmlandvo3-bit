@@ -129,6 +129,23 @@ intelligence with network management and automation.
 
 [View Repository](https://github.com/nmlandvo3-bit/AI-Driven-Network-and-IoT-Device-Management-Using-Agentic-Automation-Workflows1)
 
+---
+
+### Church Management System
+
+A Windows desktop application for church administration,
+covering members, ministries, services, finances, assets,
+staff and a preschool in one place.
+
+The project includes role-based access, expense approval,
+bank reconciliation, an audit log, PDF and Excel reports,
+and automated tests, using C#, Windows Forms and SQL Server.
+
+**Focus:** Software engineering, database design,
+desktop development and data integrity.
+
+[View Repository](https://github.com/nmlandvo3-bit/church-management-system)
+
 ## Engineering Approach
 
 My approach to technical projects emphasizes:
